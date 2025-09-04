@@ -12,7 +12,6 @@ A polished, frontend-only AI Playground inspired by multiple AI UIs. Built with 
 Chosen features (combined): model selector, temperature/max-tokens sliders, prompt templates (save/load), chat with copy & JSON download, theme toggle persisted, loading/error/empty states, keyboard accessibility.
 
 ## 2) Design
-Figma mockup (replace with your link): https://www.figma.com/file/placeholder/ai-playground
 
 Tailwind token mapping:
 - Colors (4 total): primary (blue), neutrals (background/foreground/muted), accent (emerald) — using shadcn tokens.
